@@ -936,6 +936,46 @@ h1 span, h2 span { color: var(--cyan); }
 .footer-credit a:hover { color: var(--cyan); }
 .footer-credit i { color: #3f5568; font-style: normal; }
 
+.footer-contact { display: flex; align-items: center; gap: 8px; }
+
+/* contact pills — WhatsApp / call */
+.contact-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border: 1px solid var(--line-bright);
+  border-radius: 8px;
+  background: rgba(15, 32, 53, 0.5);
+  color: #b4c8db;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  transition: border-color 0.2s, color 0.2s, background 0.2s, transform 0.15s;
+}
+
+.contact-pill svg { flex: none; }
+.contact-pill:hover { border-color: rgba(103, 232, 249, 0.55); color: var(--cyan); background: rgba(103, 232, 249, 0.07); }
+.contact-pill:active { transform: translateY(1px); }
+.contact-pill:focus-visible { outline: 2px solid rgba(103, 232, 249, 0.55); outline-offset: 2px; }
+
+.contact-wa { border-color: rgba(167, 243, 208, 0.32); color: var(--mint); }
+.contact-wa:hover { border-color: rgba(167, 243, 208, 0.6); color: var(--mint); background: rgba(167, 243, 208, 0.08); }
+
+.success-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 17px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+
+.success-contact span { color: #71879c; font-size: 10.5px; }
+
 /* ---------- responsive ---------- */
 @media (max-width: 980px) {
   .hero-section { grid-template-columns: 1fr; gap: 35px; padding-top: 75px; }
@@ -1020,6 +1060,8 @@ h1 span, h2 span { color: var(--cyan); }
   .site-footer { flex-wrap: wrap; gap: 16px; padding-top: 23px; padding-bottom: 23px; }
   .site-footer p { order: 4; width: 100%; margin: 0; }
   .footer-credit { order: 3; width: 100%; }
+  .footer-contact { order: 4; width: 100%; }
+  .site-footer p { order: 5; }
   .site-footer > a:last-child { margin-right: auto; order: 2; }
 }
 
