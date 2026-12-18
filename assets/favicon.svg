@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="اختار مشروعك">
+  <rect width="64" height="64" rx="14" fill="#07111f"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13" fill="none" stroke="#aecce7" stroke-opacity="0.25"/>
+  <g fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 17 12 32l13 15"/>
+    <path d="M39 17l13 15-13 15"/>
+  </g>
+  <circle cx="32" cy="32" r="4.5" fill="#a7f3d0"/>
+</svg>
