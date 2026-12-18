@@ -27,15 +27,14 @@ assets/og-image.png    صورة معاينة الرابط (1200×630)
 
 كل المسارات نسبية (`styles.css`، `assets/...`)، فالموقع يشتغل من أي subpath زي ما هو.
 
-## بعد النشر: تعديلين صغيرين
+## صورة معاينة الرابط (og)
 
-صورة المعاينة في واتساب/تويتر/فيسبوك محتاجة رابط مطلق، فبعد ما تعرف اللينك النهائي:
+النسخة المنشورة على GitHub Pages مضبوطة خلاص على اللينك النهائي:
 
-1. في `index.html` غيّر:
-   - `<meta property="og:image" content="assets/og-image.png">` → `content="https://<username>.github.io/<repo>/assets/og-image.png"`
-   - ونفس الحاجة في `twitter:image`.
-   - وزوّد `<meta property="og:url" content="https://<username>.github.io/<repo>/">`.
-2. لو حبيت، زوّد `<link rel="canonical" href="...">` بنفس اللينك.
+- `og:url` = `https://aboud-11.github.io/codepick/`
+- `og:image` و `twitter:image` = `https://aboud-11.github.io/codepick/assets/og-image.png`
+
+لو نقلت المشروع لدومين تاني أو غيّرت اسم الريبو، غيّر التلاتة دول في `index.html` لنفس اللينك الجديد.
 
 ## النموذج بيشتغل إزاي
 
