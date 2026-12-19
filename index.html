@@ -26,6 +26,7 @@
   <meta name="twitter:title" content="اختار مشروعك — الكود معك">
   <meta name="twitter:description" content="فكرة واضحة، تصميم مرتب، وكود قابل للبناء عليه.">
   <meta name="twitter:image" content="https://aboud-11.github.io/codepick/assets/og-image.png">
+  <meta name="twitter:image:alt" content="اختار المشروع. وخُذ الكود معك.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +34,8 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+<a class="skip-link" href="#main">تخطي إلى المحتوى</a>
 
 <div class="site-shell" id="top">
   <div class="ambient ambient-one"></div>
@@ -59,7 +62,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero-section" aria-labelledby="hero-title">
       <div class="hero-copy">
         <div class="eyebrow"><span class="live-dot"></span> مساحة أفكار جاهزة للبداية</div>
@@ -81,7 +84,7 @@
         </div>
       </div>
 
-      <div class="hero-visual" aria-label="معاينة واجهة كود">
+      <div class="hero-visual" role="img" aria-label="معاينة واجهة كود">
         <div class="visual-orbit orbit-one"></div>
         <div class="visual-orbit orbit-two"></div>
         <div class="code-window">
@@ -271,14 +274,14 @@
           </div>
 
           <label>المشروع المختار
-            <div class="selected-field" id="selected-field" role="group" aria-live="polite" tabindex="-1">
+            <span class="selected-field" id="selected-field" role="group" aria-live="polite" tabindex="-1">
               <span class="field-placeholder" id="selected-placeholder">اختر مشروعًا من البطاقات بالأعلى</span>
-            </div>
+            </span>
           </label>
 
           <label for="email-input">كيف نوصلك؟
             <input id="email-input" name="email" type="email" required autocomplete="email"
-                   inputmode="email" placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني">
+                   inputmode="email" placeholder="بريدك الإلكتروني" aria-describedby="form-hint">
           </label>
 
           <button class="button button-primary form-submit" id="submit-button" type="submit" disabled>
